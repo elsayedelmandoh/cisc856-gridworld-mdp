@@ -38,7 +38,7 @@ This project implements a 5x5 GridWorld Markov decision process (MDP) solved usi
 
 ```bash
 # clone repository
-git clone https://github.com/elsayedelmandoh/cisc-856-assignment-1
+git clone https://github.com/elsayedelmandoh/cisc856-gridworld-mdp
 cd cisc-856-assignment-1
 
 # create environment
